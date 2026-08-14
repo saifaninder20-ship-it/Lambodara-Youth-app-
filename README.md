@@ -46,6 +46,10 @@ app/src/main/java/com/lambodarayouth/chanda/
 └── Printer.kt        # ESC/POS Bluetooth printer integration and bitmap raster commands
 ```
 
+## Visual Preview
+
+Open `docs/preview.html` in a browser to see a static visual preview of the dashboard, admin panel, and thermal receipt layout before installing the APK.
+
 ## Build APK
 
 Prerequisites:
